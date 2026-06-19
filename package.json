@@ -1,0 +1,26 @@
+{
+  "name": "playwright-pom-automation",
+  "version": "1.0.0",
+  "description": "QA Automation Framework with Playwright and Page Object Model (POM)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "show-report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "pom",
+    "qa",
+    "automation",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.44.1",
+    "@types/node": "^20.14.2",
+    "typescript": "^5.4.5"
+  }
+}
